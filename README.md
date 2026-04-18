@@ -1,4 +1,4 @@
-# success is the only thing that makes being misunderstood worthwhile
+# Hi, I'm ameno
 
 Engineering leader. Building AI-native tools and infrastructure.
 
