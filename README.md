@@ -1,7 +1,5 @@
 # Hi, I'm ameno
 
-Engineering leader. Building AI-native tools and infrastructure.
-
 Fintech · Agents · Dev tooling · MCP · ACP
 
 [amenoacids.com](https://amenoacids.com) · [@amenoacids](https://x.com/amenoacids)
